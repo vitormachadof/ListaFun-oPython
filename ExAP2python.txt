@@ -1,0 +1,12 @@
+Criar uma função que gere 3 arquivos.txt a partir do seu numero de RA.
+
+Será pedido o fluxograma de cada exercício
+
+(Detalhe o numero final dos arquivos devem seguir em sequencia ex:
+1800729
+1800730
+1800731
+)
+
+Função de limitador: range[]
+
